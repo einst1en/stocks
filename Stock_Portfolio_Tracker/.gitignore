@@ -1,0 +1,17 @@
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE & Editor Configurations
+.vscode/
+.idea/
+
+# Environment
+.env
+venv/
+env/
+
+# Output Files (Generated Reports)
+output/*.csv
+output/*.txt

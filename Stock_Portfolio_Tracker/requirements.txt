@@ -1,0 +1,9 @@
+# ==============================================================================
+# Stock Portfolio Tracker - Requirements Specification
+# ==============================================================================
+# This application relies EXCLUSIVELY on the Python Standard Library.
+# No third-party or external packages (such as pandas, requests, etc.) are required.
+# Standard Library Modules Used: csv, datetime, os, sys, typing.
+#
+# Compatible with Python 3.8+
+# ==============================================================================
